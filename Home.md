@@ -20,7 +20,7 @@ _Si le Gateway ne vous a pas redirigé vers le portail LG account ( popup bloqu�
 
 Une fois authentifié sur le portail LG, ceci doit vous rediriger vers une page toute blanche, ce n'est pas une erreur! récupérer l'URL de cette page, et la copier / coller dans la configuration jeedom / step 2
 
-_Cette URL est de la forme: `https://fr.m.lgaccount.com/login/iabClose?access_token=<token1>&refresh_token=<token2>&oauth2_backend_url=https://gb.lgeapi.com/`_
+_Cette URL est de la forme:_ `https://fr.m.lgaccount.com/login/iabClose?access_token=<token1>&refresh_token=<token2>&oauth2_backend_url=https://gb.lgeapi.com/`
 
 ## Refresh Token
 
