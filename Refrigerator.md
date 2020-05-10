@@ -1,6 +1,7 @@
 # Json du monitoring
 
-```{
+```
+{
     "ActiveSavingStatus": "255",
     "ActiveSavingStatus.max": 3,
     "ActiveSavingStatus.min": 0,
@@ -17,4 +18,5 @@
     "WaterFilterUsedMonth": "255",
     "WaterFilterUsedMonth.max": 6,
     "WaterFilterUsedMonth.min": 0
-}```
+}
+```
