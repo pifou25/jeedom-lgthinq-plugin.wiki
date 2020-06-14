@@ -4,7 +4,11 @@ Plugin LG Smart Thinq pour Jeedom!
 
 # Installation
 
-Pour l'instant le plugin est en mode "dev". il faut switcher sur la branche dev, télécharger le code et copier le sous-répertoire lgthinq dans le répertoire "plugin" de jeedom. Et pis c'est tout :) 
+Vous pouvez l'installer via [l'install jeedom / github](https://github.com/NextDom/NextDom/wiki/Comment-faut-il-configurer-la-source-github-pour-Jeedom-%3F) avec ces infos:
+ID logique du plugin = **lgthinq**
+utilisateur = **pifou25**
+nom du dépot = **jeedom-lgthinq-plugin**
+branche = **dev**
 
 lien vers le dev : https://github.com/pifou25/jeedom-lgthinq-plugin/tree/dev
 
@@ -26,5 +30,8 @@ _Cette URL est de la forme:_ `https://fr.m.lgaccount.com/login/iabClose?access_t
 
 Ceci afin de pousser le paramètre (l'URL de redirection contient le token LG) et finaliser la configuration. Le bouton "Sauvegarder" a le même effet.
 
-Voilà, vous pouvez tester avec le ping server que tout a bien fonctionné.
-Vous pouvez aussi modifier le port utilisé par le serveur (5025 par défaut).
+Voilà, vous pouvez tester avec le ping server que tout a bien fonctionné, le bouton "ping" vous donne les infos suivantes:
+
+LgThinq plugin **server ok**, running since **Sun Jun 14 2020 16:16:27** GMT+0200 (heure d’été d’Europe centrale), token config is **true**
+
+Vous pouvez aussi modifier le port utilisé par le serveur (5025 par défaut). _Et l'URL pour les utilisateurs avertis (si vous lancez manuellement le serveur ailleurs...)_
