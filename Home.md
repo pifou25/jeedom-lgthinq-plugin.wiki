@@ -5,12 +5,14 @@ Plugin LG Smart Thinq pour Jeedom!
 # Installation
 
 Vous pouvez l'installer via [l'install jeedom / github](https://github.com/NextDom/NextDom/wiki/Comment-faut-il-configurer-la-source-github-pour-Jeedom-%3F) avec ces infos:
-ID logique du plugin = **lgthinq**
-utilisateur = **pifou25**
-nom du dépot = **jeedom-lgthinq-plugin**
-branche = **dev**
 
-lien vers le dev : https://github.com/pifou25/jeedom-lgthinq-plugin/tree/dev
+```ID logique du plugin = **lgthinq**```
+
+```utilisateur = **pifou25**```
+
+```nom du dépot = **jeedom-lgthinq-plugin**```
+
+```branche = **master**```
 
 # Configuration en 3 étapes
 
