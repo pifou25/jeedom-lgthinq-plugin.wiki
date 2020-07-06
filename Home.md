@@ -14,6 +14,8 @@ nom du dépot = **jeedom-lgthinq-plugin**
 
 branche = **master**
 
+Une fois la copie des fichiers réussie, vous pouvez **activer** le plugin. Puis faire une **installation des dépendances**, c'est indispensable la première fois! Cette installation est très longue sur une box smart ou sur un jeedom tournant sur un linux debian jessie, laissez donc tourner l'installation des dépendances jusqu'à 1H si besoin ! (beaucoup plus rapide sur buster)
+
 # Configuration en 3 étapes
 
 ## Choisir le pays et la langue
