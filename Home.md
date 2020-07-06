@@ -41,3 +41,11 @@ Voilà, vous pouvez tester avec le ping server que tout a bien fonctionné, le b
 LgThinq plugin **server ok**, running since **Sun Jun 14 2020 16:16:27** GMT+0200 (heure d’été d’Europe centrale), token config is **true**
 
 Vous pouvez aussi modifier le port utilisé par le serveur (5025 par défaut). _Et l'URL pour les utilisateurs avertis (si vous lancez manuellement le serveur ailleurs...)_
+
+# Synchronisation
+
+Vous pouvez utiliser ce bouton pour **découvrir** les appareils LG connectés sur votre compte LG et les importer dans Jeedom.
+
+Dans la popup, cocher les appareils à importer, et leur affecter le bon modèle de configuration dans la liste.
+
+**enregistrer** puis faire **F5 pour mettre à jour la page** avec les nouveaux objets générés.
