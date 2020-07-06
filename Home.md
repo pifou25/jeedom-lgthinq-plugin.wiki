@@ -6,23 +6,25 @@ Plugin LG Smart Thinq pour Jeedom!
 
 Vous pouvez l'installer via [l'install jeedom / github](https://github.com/NextDom/NextDom/wiki/Comment-faut-il-configurer-la-source-github-pour-Jeedom-%3F) avec ces infos:
 
-```ID logique du plugin = **lgthinq**```
+ID logique du plugin = **lgthinq**
 
-```utilisateur = **pifou25**```
+utilisateur = **pifou25**
 
-```nom du dépot = **jeedom-lgthinq-plugin**```
+nom du dépot = **jeedom-lgthinq-plugin**
 
-```branche = **master**```
+branche = **master**
 
 # Configuration en 3 étapes
 
 ## Choisir le pays et la langue
 
-Puis cliquer sur le bouton vert "Gateway" ceci doit ouvrir une popup sur le portail LG Account correspondant au choix.
+Le Pays est sur 2 lettres majuscule (FR) et la langue est une combinaison langue + pays (fr_FR ou fr_CA ...)
+
+Puis cliquer sur le bouton vert "Gateway" : ceci doit ouvrir une popup sur le portail LG Account correspondant au choix.
 
 ## S'identifier sur le site LG
 
-_Si le Gateway ne vous a pas redirigé vers le portail LG account ( popup bloquée probablement?) cliquez sur le bouton "LG Account Login"_ :) 
+_Si le Gateway ne vous a pas redirigé vers le portail LG account ( popup bloquée par votre navigateur?) cliquez sur le bouton "LG Account Login"_ :) 
 
 Une fois authentifié sur le portail LG, ceci doit vous rediriger vers une page toute blanche, ce n'est pas une erreur! récupérer l'URL de cette page, et la copier / coller dans la configuration jeedom / step 2
 
