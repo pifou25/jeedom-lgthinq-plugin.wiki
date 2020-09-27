@@ -1,6 +1,33 @@
 # Technical help for plugin development 
 
-The main class that is the entry point for jeedom is:
+Let's say the **root **directory for a new Jeedom plugin is into 
 
-`plugins/{name}/core/class/{name}.class.php`
-`plugins/lgthinq/core/class/lgthinq.class.php`
+`plugins/{name}` that means for us `plugins/lgthinq` and every files and paths on this page are relative to this 'plugin root dir'.
+
+the absolute path should be something like `/var/www/html/plugins/{name}/`
+
+
+## Entry point PHP
+
+The main class that is the entry point for jeedom is, from the plugin root dir:
+
+`./core/class/{name}.class.php`
+
+`./core/class/lgthinq.class.php`
+
+This class contains both the `lgthinq extends eqLogic` for each object, and also the `lgthinqCmd extends cmd` for each commands of the object.
+
+## Configuration of the plugin
+
+The HTML Form commands for configuration are into the template  in `./desktop/modal/include.php`
+
+## Ajax responses
+
+The HTML Form call ajax action located in the `./core/ajax/lgthinq.ajax.php`, may include also core class if required.
+
+## Main page of the plugin
+
+The main page is the first one you get when opening the plugin, it usually contains the list of every configured objects, and also one - or more - link(s) to the Configuration Form.
+
+Main page is `/desktop/{name}.php `
+
