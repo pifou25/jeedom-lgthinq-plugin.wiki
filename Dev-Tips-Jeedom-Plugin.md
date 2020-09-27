@@ -29,5 +29,7 @@ The HTML Form call ajax action located in the `./core/ajax/lgthinq.ajax.php`, ma
 
 The main page is the first one you get when opening the plugin, it usually contains the list of every configured objects, and also one - or more - link(s) to the Configuration Form.
 
+This page also contains the tabs for editing / configuring any object, the first panel for activate / rename / change the parent relationship, and so on... The second panel for adding / deleting / editing any command and information.
+
 Main page is `/desktop/{name}.php `
 
