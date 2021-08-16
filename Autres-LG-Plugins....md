@@ -22,8 +22,6 @@ docker run -d --name homeassistant --privileged \
 ```
 docker run -d -p 8080:8080 -p 8443:443 -v /userdata:/opt/domoticz/userdata -e TZ=Europe/Paris --name=domoticz domoticz/domoticz
 ```
-Ajouter les devices identifiés via `lsusb` avec l'argument: `--device=<device_id>` see https://hub.docker.com/r/domoticz/domoticz
+(Il n'y a pas besoin d'ajouter des devices USB, sinon il faudrait les ajouter en les identifiant via `lsusb` avec l'argument: `--device=<device_id>` see https://hub.docker.com/r/domoticz/domoticz)
 
-
-
-Puis tester le plugin...
+Installer le plugin LGThinq https://github.com/majki09/domoticz_lg_thinq_plugin Puis tester suivant sa doc...
