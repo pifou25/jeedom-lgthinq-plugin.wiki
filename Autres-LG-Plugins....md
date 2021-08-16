@@ -17,7 +17,7 @@ docker run -d --name homeassistant --privileged \
  ghcr.io/home-assistant/home-assistant:stable
 ```
 
-## Domoticz
+# Domoticz
 
 ```
 docker run -d -p 8080:8080 -p 8443:443 -v /userdata:/opt/domoticz/userdata -e TZ=Europe/Paris --name=domoticz domoticz/domoticz
