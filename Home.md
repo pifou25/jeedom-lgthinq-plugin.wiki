@@ -1,6 +1,7 @@
 # Welcome to the jeedom-lgthinq-plugin wiki!
 
 Plugin LG Smart Thinq pour Jeedom!
+_tip:* La Doc Officielle de ce plugin est dispo ici : https://pifou25.github.io/jeedom-lgthinq-plugin/fr_FR/ il s'agit du rep /docs de la branche de dev.
 
 # Installation
 
