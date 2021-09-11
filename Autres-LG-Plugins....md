@@ -13,7 +13,7 @@ Installer un container Home Assistant ( default port 8123 ) puis installer le pl
 En vrai, il faut d'abords installer le plugin, i.e. copier les fichiers dans le répertoire host /custom_components qui est partagé avec le container. Ce n'est pas clair si ce plugin est compatible v1 ou v2
 ```
 docker run -d --name homeassistant --privileged \
- -e TZ=MY_TIME_ZONE -v /hass:/config --network=host --volume /custom_components:/config/custom_components \
+ -e TZ=Europe/Paris -v /hass:/config --network=host --volume /custom_components:/config/custom_components \
  ghcr.io/home-assistant/home-assistant:stable
 ```
 
