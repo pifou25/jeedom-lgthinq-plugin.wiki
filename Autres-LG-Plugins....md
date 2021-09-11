@@ -2,7 +2,7 @@
 
 Installer un container HomeBridge de base ( default port 8581 )
 
-```docker run --net=host --name=homebridge -v $(pwd)/homebridge:/homebridge oznu/homebridge:ubuntu```
+```docker run -d --net=host --name=homebridge -v $(pwd)/homebridge:/homebridge oznu/homebridge:ubuntu```
 
 Via l'interface, rechercher le plugin `wideq` l'installer le tester... Ne prend en compte que les appareils LG v1 ?? 
 
