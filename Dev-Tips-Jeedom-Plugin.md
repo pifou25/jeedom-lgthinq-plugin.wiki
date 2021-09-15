@@ -1,3 +1,5 @@
+[**FR**] [[How-To: Développement d'un Plugin Jeedom]()]
+
 # Technical help for plugin development 
 
 Let's say the **root **directory for a new Jeedom plugin is into 
