@@ -5,3 +5,12 @@
 ...
 
 # Z-Wave Plugin
+
+[[Doc](https://doc.jeedom.com/fr_FR/plugins/automation%20protocol/openzwave/)] [[Github](https://github.com/jeedom/plugin-openzwave)]
+
+## Zwave Cloner
+
+[[Prez Community](https://community.jeedom.com/t/zwave-cloner-backup-restore-de-vos-controleurs-zwave/17605)] : Ce logiciel permet d'exporter / importer la 'topologie' du contrôleur z-wave. Evite d'avoir à exclure / inclure tous les modules lors d'un changement de contrôleur.
+
+[[Tuto jMQTT + z-wave](https://community.jeedom.com/t/tuto-jmqtt-mosquitto-zwavejs2mqtt/62882/16)]
+
