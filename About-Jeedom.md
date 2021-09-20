@@ -4,6 +4,8 @@
 
 ...
 
+[[Galerie d'icônes](http://jeedomalf.free.fr/galerie/)]
+
 # Z-Wave Plugin
 
 [[Doc](https://doc.jeedom.com/fr_FR/plugins/automation%20protocol/openzwave/)] [[Github](https://github.com/jeedom/plugin-openzwave)]
