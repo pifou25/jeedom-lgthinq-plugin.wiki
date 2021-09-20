@@ -2,7 +2,15 @@
 
 [[Jeedom](https://www.jeedom.com/)] [[Comunity](https://community.jeedom.com/)] [[Blog](https://blog.jeedom.com/)] [[Doc](https://doc.jeedom.com/)] [[PhpDoc](https://doc.jeedom.com/dev/phpdoc/4.1/)] [[Github](https://github.com/jeedom/core)]
 
-[[Jeedomiser](https://jeedomiser.fr/)]
+[[Jeedomiser](https://jeedomiser.fr/)] [[Ma Maison Intelligente](http://ma-maison-intelligente.fr/)]
+[[Jeedom Facile](https://www.jeedom-facile.fr/)]
+[[Domo Blog](https://www.domo-blog.fr/domotique/jeedom/)]
+[[Planète Domotique](https://www.planete-domotique.com/blog/tag/jeedom/)]
+[[Lunarok Domotique](https://lunarok-domotique.com/)]
+[[Domadoo](https://blog.domadoo.fr/solution_domotique/jeedom/)]
+[[Sarakah](https://sarakha63-domotique.fr/)]
+[[Nord Domotique](https://blog.nord-domotique.com/domotique/box-domotique/jeedom/)]
+[[Domo & Geek](https://domoandgeek.fr/category/domotique/jeedom/)]
 
 [[Galerie d'icônes](http://jeedomalf.free.fr/galerie/)]
 
