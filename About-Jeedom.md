@@ -14,3 +14,5 @@
 
 [[Tuto jMQTT + z-wave](https://community.jeedom.com/t/tuto-jmqtt-mosquitto-zwavejs2mqtt/62882/16)]
 
+[[OpenZWave 1.6 + Zwave2MQTT](https://community.jeedom.com/t/openzwave-1-6-zwave2mqtt-jmqtt/18801/14)]
+
