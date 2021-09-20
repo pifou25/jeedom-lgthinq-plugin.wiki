@@ -14,6 +14,12 @@
 
 [[Prez Community](https://community.jeedom.com/t/zwave-cloner-backup-restore-de-vos-controleurs-zwave/17605)] : Ce logiciel permet d'exporter / importer la 'topologie' du contrôleur z-wave. Evite d'avoir à exclure / inclure tous les modules lors d'un changement de contrôleur.
 
+## Backup Zwave
+
+[[Backup Zwave xml](https://community.jeedom.com/t/fonctionnement-fichier-de-config-zwave-et-de-son-backup/50183/3)] importer / exporter le paramétrage Jeedom des objets zwave
+
+## Zwave2MQTT
+
 [[Tuto jMQTT + z-wave](https://community.jeedom.com/t/tuto-jmqtt-mosquitto-zwavejs2mqtt/62882/16)]
 
 [[OpenZWave 1.6 + Zwave2MQTT](https://community.jeedom.com/t/openzwave-1-6-zwave2mqtt-jmqtt/18801/14)]
