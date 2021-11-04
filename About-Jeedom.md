@@ -11,6 +11,7 @@
 [[Sarakah](https://sarakha63-domotique.fr/)]
 [[Nord Domotique](https://blog.nord-domotique.com/domotique/box-domotique/jeedom/)]
 [[Domo & Geek](https://domoandgeek.fr/category/domotique/jeedom/)]
+[[Projets DIY](https://projetsdiy.fr/domotique/jeedom-domotique/)]
 
 [[Galerie d'icônes](http://jeedomalf.free.fr/galerie/)]
 
