@@ -1,6 +1,9 @@
 Vérifier cet autre fork Github de Wideq, [branche api2_rebased](https://github.com/pneumaticdeath/wideq)
 
 Peut-être aussi un projet [Proxy Thinq2Mqtt](https://github.com/mgwoj/Thinq-MQTT-Proxy)
+
+... Aussi un [portage JS](https://github.com/ssut/wideq-js)
+
 # Homebridge:
 
 Installer un container HomeBridge de base ( default port 8581 )
