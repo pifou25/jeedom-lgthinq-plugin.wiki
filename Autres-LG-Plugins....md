@@ -1,3 +1,5 @@
+Vérifier cet autre Github, [branche api2_rebased](https://github.com/pneumaticdeath/wideq)
+
 # Homebridge:
 
 Installer un container HomeBridge de base ( default port 8581 )
