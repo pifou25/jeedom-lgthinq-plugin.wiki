@@ -36,3 +36,7 @@ Installer le plugin LGThinq https://github.com/majki09/domoticz_lg_thinq_plugin 
 # HopenHab
 
 Suivre [ce fil de la Community OpenHab](https://community.openhab.org/t/lg-smart-thinq/38818)
+
+# Hubitat
+
+Autre [fil à surveiller de la Community Hubitat](https://community.hubitat.com/t/my-god-anyone-attempted-an-lg-thinq-integration/51925)
