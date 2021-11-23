@@ -27,3 +27,9 @@ docker run -d -p 8080:8080 -p 8443:443 -v /userdata:/opt/domoticz/userdata -e TZ
 (Il n'y a pas besoin d'ajouter des devices USB, sinon il faudrait les ajouter en les identifiant via `lsusb` avec l'argument: `--device=<device_id>` see https://hub.docker.com/r/domoticz/domoticz)
 
 Installer le plugin LGThinq https://github.com/majki09/domoticz_lg_thinq_plugin Puis tester suivant sa doc...
+
+(à tester aussi: https://github.com/olinek2/LGAC_SmartT)
+
+# HopenHab
+
+Suivre [ce fil de la Community OpenHab](https://community.openhab.org/t/lg-smart-thinq/38818)
