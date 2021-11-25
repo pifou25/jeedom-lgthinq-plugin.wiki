@@ -32,7 +32,13 @@ docker run -d -p 8080:8080 -p 8443:443 -v /userdata:/opt/domoticz/userdata -e TZ
 ```
 (Il n'y a pas besoin d'ajouter des devices USB, sinon il faudrait les ajouter en les identifiant via `lsusb` avec l'argument: `--device=<device_id>` see https://hub.docker.com/r/domoticz/domoticz)
 
-Installer le plugin LGThinq https://github.com/majki09/domoticz_lg_thinq_plugin Puis tester suivant sa doc...
+Installer le plugin LGThinq https://github.com/majki09/domoticz_lg_thinq_plugin Puis tester suivant sa doc:
+
+```
+git clone https://github.com/majki09/domoticz_lg_thinq_plugin.git lgthinq
+cd lgthinq
+docker exec -ti domoticz /usr/bin/python3.7 /opt/domoticz/userdata/plugins/lgthinq/example.py -c FR -l fr-FR
+```
 
 (à tester aussi: https://github.com/olinek2/LGAC_SmartT)
 
