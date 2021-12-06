@@ -33,3 +33,4 @@
 
 [[OpenZWave 1.6 + Zwave2MQTT](https://community.jeedom.com/t/openzwave-1-6-zwave2mqtt-jmqtt/18801/14)]
 
+[[Liste des classes Z-wave](http://wiki.micasaverde.com/index.php/ZWave_Command_Classes)]
