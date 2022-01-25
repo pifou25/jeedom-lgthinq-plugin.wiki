@@ -1,4 +1,4 @@
-[**FR**] [[How-To: Développement d'un Plugin Jeedom]()]
+[**FR**] [[How-To: Développement d'un Plugin Jeedom](https://community.jeedom.com/t/how-to-creation-dun-plugin/25853)]
 
 # Technical help for plugin development 
 
