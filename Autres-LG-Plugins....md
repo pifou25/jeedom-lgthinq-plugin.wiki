@@ -2,6 +2,8 @@ Vérifier cet autre fork Github de Wideq, [branche api2_rebased](https://github.
 
 Peut-être aussi un projet [Proxy Thinq2Mqtt](https://github.com/mgwoj/Thinq-MQTT-Proxy)
 
+ * https://github.com/Flip76/thinq2_mqtt Ce script python utilise Thinq2
+
 ... Aussi un [portage JS](https://github.com/ssut/wideq-js)
 
 # Homebridge:
