@@ -35,3 +35,36 @@ This page also contains the tabs for editing / configuring any object, the first
 
 Main page is `/desktop/{name}.php `
 
+# Visual Studio Configuration for Auto-Copy
+
+Using both Visual Studio Code extensions : `multi command` (from @ryuta46) and `command runner` (from @edonet) I can add a 'multi-command' triggered on 'Ctrl+s' shortkey (when saving file) that copy the file to another directory:
+
+## Add into settings.json
+Create a new 'multi command' named `copyFile` : adjust the destination as needed
+```
+    "multiCommand.commands": [
+
+        {
+            "command": "multiCommand.copyFile",
+            "sequence": [
+                {
+                    "command": "command-runner.run",
+                    "args": { "command": "cp ${file} x:/${relativeFile}" }
+                }
+            ]
+        }
+    ],
+```
+## Add into keybindings.json
+Trigger the previously defined copyFile multicommand on 'Ctrl+s'
+```
+[
+    {
+        "key": "ctrl+s",
+        "command": "extension.multiCommand.execute",
+        "args": { 
+            "command": "multiCommand.copyFile"
+        }
+    }
+]
+```
