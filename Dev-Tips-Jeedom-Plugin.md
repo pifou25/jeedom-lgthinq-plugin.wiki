@@ -40,20 +40,24 @@ Main page is `/desktop/{name}.php `
 Using both Visual Studio Code extensions : `multi command` (from @ryuta46) and `command runner` (from @edonet) I can add a 'multi-command' triggered on 'Ctrl+s' shortkey (when saving file) that copy the file to another directory:
 
 ## Add into settings.json
-Create a new 'multi command' named `copyFile` : adjust the destination as needed
+Create a new 'multi command' named `copyFile` : adjust the destination as needed. This command save the file, wait 2 seconds, and copy to another location.
 ```
     "multiCommand.commands": [
 
         {
             "command": "multiCommand.copyFile",
+            "label": "Copy file to another location",
+            "description": "copy the current $file to another root hard-coded destination, require 'command-runner' plugin.",
+            "interval": 2,
             "sequence": [
+                "workbench.action.files.save",
                 {
                     "command": "command-runner.run",
-                    "args": { "command": "cp ${file} x:/${relativeFile}" }
+                    "args": { "command": "cp \"${file}\" \"x:/${relativeFile}\"" }
                 }
             ]
         }
-    ],
+    ]
 ```
 ## Add into keybindings.json
 Trigger the previously defined copyFile multicommand on 'Ctrl+s'
@@ -64,7 +68,8 @@ Trigger the previously defined copyFile multicommand on 'Ctrl+s'
         "command": "extension.multiCommand.execute",
         "args": { 
             "command": "multiCommand.copyFile"
-        }
+        },
+        "when": "editorTextFocus"
     }
 ]
 ```
