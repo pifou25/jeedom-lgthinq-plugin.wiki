@@ -51,3 +51,13 @@ Vous pouvez utiliser ce bouton pour **découvrir** les appareils LG connectés s
 Dans la popup, cocher les appareils à importer, et leur affecter le bon modèle de configuration dans la liste.
 
 **enregistrer** puis faire **F5 pour mettre à jour la page** avec les nouveaux objets générés.
+
+# Git Tips !
+
+Branches renommées, dev est devenu master, mettre à jour le .git local en cli:
+```
+git branch -m dev master
+git fetch origin
+git branch -u origin/master master
+git remote set-head origin -a
+```
