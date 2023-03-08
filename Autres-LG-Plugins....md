@@ -25,6 +25,9 @@ docker run -d --name homeassistant --privileged \
  ghcr.io/home-assistant/home-assistant:stable
 ```
 
+Il serait possible d'utiliser la lib sans HA avec un simple example.py:
+https://github.com/ollo69/ha-smartthinq-sensors/issues/388 
+
 # Domoticz
 
 Le plugin LG Domoticz ne détecte que les appareils LG.v2, pas les plus anciens.
