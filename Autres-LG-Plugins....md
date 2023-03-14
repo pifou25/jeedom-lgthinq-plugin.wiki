@@ -1,6 +1,6 @@
 Vérifier cet autre fork Github de Wideq, [branche api2_rebased](https://github.com/pneumaticdeath/wideq)
 
-Peut-être aussi un projet [Proxy Thinq2Mqtt](https://github.com/mgwoj/Thinq-MQTT-Proxy)
+Peut-être aussi un projet [Proxy Thinq2Mqtt](https://github.com/mgwoj/Thinq-MQTT-Proxy) [Ce projet](https://github.com/dkneisz/Thinq-MQTT-Proxy) va dans le [docker hub](https://hub.docker.com/r/dkneisz/thinq2mqtt)
 
  * [thinq2_mqtt](https://github.com/Flip76/thinq2_mqtt) : Ce script python utilise [Thinq2](https://github.com/tinkerborg/thinq2-python) ou peut être [wideq - api2_merged](https://github.com/pneumaticdeath/wideq/tree/api2_merged)
 
