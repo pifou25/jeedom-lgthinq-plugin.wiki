@@ -33,7 +33,7 @@ https://github.com/ollo69/ha-smartthinq-sensors/issues/388
 Le plugin LG Domoticz ne détecte que les appareils LG.v2, pas les plus anciens.
 
 ```
-docker run -d -p 8080:8080 -p 8443:443 -v /userdata:/opt/domoticz/userdata -e TZ=Europe/Paris --name=domoticz domoticz/domoticz
+docker run -d -p 8080:8080 -p 8443:443 -v $PWD/domoticz:/opt/domoticz/userdata -e TZ=Europe/Paris --name=domoticz domoticz/domoticz
 ```
 (Il n'y a pas besoin d'ajouter des devices USB, sinon il faudrait les ajouter en les identifiant via `lsusb` avec l'argument: `--device=<device_id>` see https://hub.docker.com/r/domoticz/domoticz)
 
@@ -42,7 +42,9 @@ Installer le plugin LGThinq https://github.com/majki09/domoticz_lg_thinq_plugin 
 ```
 git clone https://github.com/majki09/domoticz_lg_thinq_plugin.git lgthinq
 cd lgthinq
-docker exec -ti domoticz /usr/bin/python3.7 /opt/domoticz/userdata/plugins/lgthinq/example.py -c FR -l fr-FR
+chmod +x plugin.py
+docker exec -ti domoticz bash
+python3 /opt/domoticz/userdata/plugins/lgthinq/example.py -c FR -l fr-FR -v
 ```
 
 (à tester aussi: https://github.com/olinek2/LGAC_SmartT)
